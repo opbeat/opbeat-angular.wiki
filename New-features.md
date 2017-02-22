@@ -1,3 +1,3 @@
-## Public api
+## Global api
 
 `opbeat.setInitialPageLoadName('New name')`
